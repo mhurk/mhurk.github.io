@@ -1,68 +1,68 @@
 [
   {
     "temp_bin": -4.0,
-    "cycles": 3,
-    "avg_duration_min": 9.42
+    "cycles": 4,
+    "avg_duration_min": 9.0
   },
   {
     "temp_bin": -3.0,
-    "cycles": 6,
-    "avg_duration_min": 7.75
+    "cycles": 9,
+    "avg_duration_min": 7.58
   },
   {
     "temp_bin": -2.0,
-    "cycles": 31,
-    "avg_duration_min": 8.42
+    "cycles": 38,
+    "avg_duration_min": 7.99
   },
   {
     "temp_bin": -1.0,
-    "cycles": 55,
-    "avg_duration_min": 8.63
+    "cycles": 63,
+    "avg_duration_min": 8.54
   },
   {
     "temp_bin": 0.0,
-    "cycles": 166,
-    "avg_duration_min": 8.85
+    "cycles": 144,
+    "avg_duration_min": 8.84
   },
   {
     "temp_bin": 1.0,
-    "cycles": 161,
-    "avg_duration_min": 8.57
+    "cycles": 166,
+    "avg_duration_min": 8.65
   },
   {
     "temp_bin": 2.0,
     "cycles": 194,
-    "avg_duration_min": 8.78
+    "avg_duration_min": 8.75
   },
   {
     "temp_bin": 3.0,
-    "cycles": 136,
-    "avg_duration_min": 8.91
+    "cycles": 151,
+    "avg_duration_min": 8.86
   },
   {
     "temp_bin": 4.0,
-    "cycles": 111,
-    "avg_duration_min": 8.65
+    "cycles": 119,
+    "avg_duration_min": 8.75
   },
   {
     "temp_bin": 5.0,
-    "cycles": 34,
-    "avg_duration_min": 9.01
+    "cycles": 53,
+    "avg_duration_min": 8.95
   },
   {
     "temp_bin": 6.0,
-    "cycles": 6,
-    "avg_duration_min": 9.88
+    "cycles": 8,
+    "avg_duration_min": 8.81
   },
   {
     "temp_bin": 7.0,
-    "cycles": 7,
-    "avg_duration_min": 7.07
+    "cycles": 8,
+    "avg_duration_min": 7.28
   },
   {
     "temp_bin": 8.0,
-    "cycles": 2,
-    "avg_duration_min": 2.62
+    "cycles": 4,
+    "avg_duration_min": 5.0
   },
   {
     "temp_bin": 9.0,
@@ -75,27 +75,22 @@
     "avg_duration_min": 1.0
   },
   {
-    "temp_bin": 11.0,
-    "cycles": 1,
-    "avg_duration_min": 1.0
-  },
-  {
     "temp_bin": 12.0,
-    "cycles": 1,
-    "avg_duration_min": 2.0
+    "cycles": 3,
+    "avg_duration_min": 1.42
   },
   {
     "temp_bin": 13.0,
     "cycles": 2,
-    "avg_duration_min": 1.88
+    "avg_duration_min": 2.88
   },
   {
     "temp_bin": 14.0,
-    "cycles": 2,
-    "avg_duration_min": 2.5
+    "cycles": 1,
+    "avg_duration_min": 1.75
   },
   {
-    "temp_bin": 15.0,
+    "temp_bin": 17.0,
     "cycles": 1,
     "avg_duration_min": 3.25
   }

@@ -103,18 +103,19 @@ def sync_ops_charts() -> list[str]:
 def sync_battery_heatmap() -> list[str]:
     """Republish the battery state-of-charge heatmap (hour x date).
 
-    house_monitor's battery/sizing_report.html publishes its own heatmap as
-    {date: {hour: soc}}; only the last ~2 months get republished here since
-    the server's own window already runs several months back and the source
-    keeps growing, but this repo's copy should stay a stable size.
+    house_monitor's battery/usage_report.html publishes its own heatmap as
+    {date: {hour: soc}} (moved here from sizing_report.html); only the last
+    ~2 months get republished here since the server's own window already
+    runs several months back and the source keeps growing, but this repo's
+    copy should stay a stable size.
     """
-    sizing = fetch_report_data("battery/sizing_report.html")
-    if sizing is None:
+    usage = fetch_report_data("battery/usage_report.html")
+    if usage is None:
         return []
 
     cutoff = date.today() - timedelta(days=BATTERY_HEATMAP_DAYS)
     cells = []
-    for day_str, hours in sizing["heatmap"].items():
+    for day_str, hours in usage["heatmap"].items():
         d = date.fromisoformat(day_str)
         if d < cutoff:
             continue

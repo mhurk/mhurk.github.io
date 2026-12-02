@@ -2,18 +2,18 @@
   "states": [
     {
       "state": "MPPT",
-      "count": 146685,
-      "pct": 69.21
+      "count": 147090,
+      "pct": 69.26
     },
     {
       "state": "STARTING",
       "count": 60174,
-      "pct": 28.39
+      "pct": 28.33
     },
     {
       "state": "SLEEPING",
-      "count": 2192,
-      "pct": 1.03
+      "count": 2214,
+      "pct": 1.04
     },
     {
       "state": "THROTTLED",
@@ -31,6 +31,6 @@
       "pct": 0.0
     }
   ],
-  "total_samples": 211951,
-  "mppt_pct_awake": 69.93
+  "total_samples": 212378,
+  "mppt_pct_awake": 69.99
 }
