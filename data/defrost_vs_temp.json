@@ -26,28 +26,28 @@
   },
   {
     "temp_bin": 1.0,
-    "cycles": 166,
+    "cycles": 167,
     "avg_duration_min": 8.65
   },
   {
     "temp_bin": 2.0,
-    "cycles": 194,
-    "avg_duration_min": 8.75
+    "cycles": 200,
+    "avg_duration_min": 8.67
   },
   {
     "temp_bin": 3.0,
-    "cycles": 151,
-    "avg_duration_min": 8.86
+    "cycles": 156,
+    "avg_duration_min": 8.84
   },
   {
     "temp_bin": 4.0,
-    "cycles": 119,
-    "avg_duration_min": 8.75
+    "cycles": 124,
+    "avg_duration_min": 8.71
   },
   {
     "temp_bin": 5.0,
-    "cycles": 53,
-    "avg_duration_min": 8.95
+    "cycles": 54,
+    "avg_duration_min": 8.94
   },
   {
     "temp_bin": 6.0,
@@ -56,8 +56,8 @@
   },
   {
     "temp_bin": 7.0,
-    "cycles": 8,
-    "avg_duration_min": 7.28
+    "cycles": 10,
+    "avg_duration_min": 7.32
   },
   {
     "temp_bin": 8.0,

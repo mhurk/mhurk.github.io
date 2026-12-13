@@ -190,7 +190,7 @@
     {
       "temp_bin": -4,
       "humidity_bin": 85,
-      "count": 1
+      "count": 3
     },
     {
       "temp_bin": -4,
@@ -280,7 +280,7 @@
     {
       "temp_bin": -3,
       "humidity_bin": 75,
-      "count": 0
+      "count": 1
     },
     {
       "temp_bin": -3,
@@ -290,7 +290,7 @@
     {
       "temp_bin": -3,
       "humidity_bin": 85,
-      "count": 6
+      "count": 8
     },
     {
       "temp_bin": -3,
@@ -375,12 +375,12 @@
     {
       "temp_bin": -2,
       "humidity_bin": 70,
-      "count": 0
+      "count": 1
     },
     {
       "temp_bin": -2,
       "humidity_bin": 75,
-      "count": 4
+      "count": 5
     },
     {
       "temp_bin": -2,
@@ -390,7 +390,7 @@
     {
       "temp_bin": -2,
       "humidity_bin": 85,
-      "count": 5
+      "count": 8
     },
     {
       "temp_bin": -2,
@@ -490,12 +490,12 @@
     {
       "temp_bin": -1,
       "humidity_bin": 85,
-      "count": 8
+      "count": 9
     },
     {
       "temp_bin": -1,
       "humidity_bin": 90,
-      "count": 29
+      "count": 30
     },
     {
       "temp_bin": -1,
@@ -580,12 +580,12 @@
     {
       "temp_bin": 0,
       "humidity_bin": 75,
-      "count": 8
+      "count": 9
     },
     {
       "temp_bin": 0,
       "humidity_bin": 80,
-      "count": 18
+      "count": 20
     },
     {
       "temp_bin": 0,
@@ -775,7 +775,7 @@
     {
       "temp_bin": 2,
       "humidity_bin": 70,
-      "count": 7
+      "count": 8
     },
     {
       "temp_bin": 2,
@@ -870,12 +870,12 @@
     {
       "temp_bin": 3,
       "humidity_bin": 65,
-      "count": 3
+      "count": 4
     },
     {
       "temp_bin": 3,
       "humidity_bin": 70,
-      "count": 7
+      "count": 8
     },
     {
       "temp_bin": 3,
@@ -900,7 +900,7 @@
     {
       "temp_bin": 3,
       "humidity_bin": 95,
-      "count": 38
+      "count": 40
     },
     {
       "temp_bin": 4,
@@ -1000,7 +1000,7 @@
     {
       "temp_bin": 4,
       "humidity_bin": 95,
-      "count": 13
+      "count": 14
     },
     {
       "temp_bin": 5,
@@ -1200,7 +1200,7 @@
     {
       "temp_bin": 6,
       "humidity_bin": 95,
-      "count": 1
+      "count": 2
     },
     {
       "temp_bin": 7,
@@ -1300,7 +1300,7 @@
     {
       "temp_bin": 7,
       "humidity_bin": 95,
-      "count": 2
+      "count": 3
     },
     {
       "temp_bin": 8,

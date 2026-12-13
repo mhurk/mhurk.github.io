@@ -31,42 +31,42 @@
   },
   {
     "humidity_bin": 65,
-    "cycles": 12,
-    "avg_duration_min": 8.06
+    "cycles": 13,
+    "avg_duration_min": 8.17
   },
   {
     "humidity_bin": 70,
-    "cycles": 31,
-    "avg_duration_min": 8.26
+    "cycles": 34,
+    "avg_duration_min": 8.29
   },
   {
     "humidity_bin": 75,
-    "cycles": 52,
-    "avg_duration_min": 8.54
+    "cycles": 55,
+    "avg_duration_min": 8.55
   },
   {
     "humidity_bin": 80,
-    "cycles": 79,
-    "avg_duration_min": 8.69
+    "cycles": 81,
+    "avg_duration_min": 8.77
   },
   {
     "humidity_bin": 85,
-    "cycles": 170,
-    "avg_duration_min": 8.89
+    "cycles": 178,
+    "avg_duration_min": 8.83
   },
   {
     "humidity_bin": 90,
-    "cycles": 277,
+    "cycles": 278,
     "avg_duration_min": 8.65
   },
   {
     "humidity_bin": 95,
-    "cycles": 293,
+    "cycles": 297,
     "avg_duration_min": 8.68
   },
   {
     "humidity_bin": 100,
-    "cycles": 20,
-    "avg_duration_min": 9.72
+    "cycles": 21,
+    "avg_duration_min": 9.76
   }
 ]
