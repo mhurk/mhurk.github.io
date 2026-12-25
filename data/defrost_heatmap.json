@@ -695,12 +695,12 @@
     {
       "temp_bin": 1,
       "humidity_bin": 90,
-      "count": 44
+      "count": 46
     },
     {
       "temp_bin": 1,
       "humidity_bin": 95,
-      "count": 63
+      "count": 64
     },
     {
       "temp_bin": 2,
@@ -790,17 +790,17 @@
     {
       "temp_bin": 2,
       "humidity_bin": 85,
-      "count": 31
+      "count": 32
     },
     {
       "temp_bin": 2,
       "humidity_bin": 90,
-      "count": 51
+      "count": 56
     },
     {
       "temp_bin": 2,
       "humidity_bin": 95,
-      "count": 64
+      "count": 66
     },
     {
       "temp_bin": 3,
@@ -890,17 +890,17 @@
     {
       "temp_bin": 3,
       "humidity_bin": 85,
-      "count": 32
+      "count": 33
     },
     {
       "temp_bin": 3,
       "humidity_bin": 90,
-      "count": 41
+      "count": 43
     },
     {
       "temp_bin": 3,
       "humidity_bin": 95,
-      "count": 40
+      "count": 41
     },
     {
       "temp_bin": 4,
@@ -995,7 +995,7 @@
     {
       "temp_bin": 4,
       "humidity_bin": 90,
-      "count": 27
+      "count": 30
     },
     {
       "temp_bin": 4,

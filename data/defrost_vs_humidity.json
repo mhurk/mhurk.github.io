@@ -51,18 +51,18 @@
   },
   {
     "humidity_bin": 85,
-    "cycles": 178,
-    "avg_duration_min": 8.83
+    "cycles": 180,
+    "avg_duration_min": 8.82
   },
   {
     "humidity_bin": 90,
-    "cycles": 278,
-    "avg_duration_min": 8.65
+    "cycles": 290,
+    "avg_duration_min": 8.61
   },
   {
     "humidity_bin": 95,
-    "cycles": 297,
-    "avg_duration_min": 8.68
+    "cycles": 301,
+    "avg_duration_min": 8.65
   },
   {
     "humidity_bin": 100,
